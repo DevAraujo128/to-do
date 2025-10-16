@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+:root {
+  --primary: #4f46e5;
+  --dark: #0f172a;
+  --darker: #0a0f1c;
+  --light: #e2e8f0e3;
+  --glass: rgba(255, 255, 255, 0.2);
+}
+
+body {
+    background-image: url('./img/fundo-de-galaxia-espacial.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.container {
+    background-color: var(--glass);
+    width: 500px;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 0 auto;
+    margin-top: 130px;
+}
+
+.container h1 {
+    text-align: center;
+    color: var(--light);
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-size: 2.4rem;
+}
+
+.input-task {
+    border: none;
+    border-radius: 5px;
+    width: 330px;
+    height: 35px;
+    padding-left: 10px;
+    font-size: 0.9rem;
+    background-color: var(--light);
+}
+
+.btn-add-task {
+    border: none;
+    font-weight: 600;
+    border-radius: 5px;
+    height: 35px;
+    width: 80px;
+    background-color: var(--light);
+    color: var(--darker);
+    float: right;
+    cursor: pointer;
+}
+
+.btn-add-task:hover{
+   opacity: 0.9;
+}
+
+.btn-add-task:active{
+   opacity: 0.6;
+}
+
+.list-task {
+    width: 100%;
+    list-style: none;
+    margin-top: 30px;
+}
+
+.task {
+    display: flex;
+    height: 40px;
+    align-items: center; 
+    margin-bottom: 10px;
+    border-radius: 5px;
+    justify-content: space-between;
+    background-color: var(--light);
+    padding-left: 10px;
+}
+
+.task-icons {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-right: 10px;
+}
+
+.fa-check, .fa-trash {
+    transition: opacity 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.task.done .task-text {
+    text-decoration: line-through;
+    background-color: #8fac55;
+
+}
